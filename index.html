@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Burri Eeswara Prasanna Kumari, an aspiring software developer and AI & IoT enthusiast building practical technology solutions.">
+  <meta name="theme-color" content="#080a14">
+  <meta property="og:title" content="Burri Eeswara Prasanna Kumari | Developer Portfolio">
+  <meta property="og:description" content="Aspiring Software Developer | AI & IoT Enthusiast">
+  <meta property="og:type" content="website">
+  <title>Prasanna Kumari | Developer Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="pointer-glow" id="pointerGlow" aria-hidden="true"></div>
+
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V9h4v2a5 5 0 0 1 2-3ZM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="icon-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5M22 9v6"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></symbol>
+    <symbol id="icon-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/><rect x="9" y="9" width="6" height="6" rx="1"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="icon-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></symbol>
+    <symbol id="icon-circuit" viewBox="0 0 24 24"><path d="M8 3v5M16 3v5M8 16v5M16 16v5M3 8h5M16 8h5M3 16h5M16 16h5"/><rect x="8" y="8" width="8" height="8" rx="2"/><path d="M12 11v2"/></symbol>
+    <symbol id="icon-brain" viewBox="0 0 24 24"><path d="M9.5 4A3.5 3.5 0 0 0 6 7.5v.7A3.5 3.5 0 0 0 4 15a3.5 3.5 0 0 0 3.5 5H9V4.5A.5.5 0 0 0 8.5 4ZM14.5 4A3.5 3.5 0 0 1 18 7.5v.7a3.5 3.5 0 0 1 2 6.8 3.5 3.5 0 0 1-3.5 5H15V4.5a.5.5 0 0 1 .5-.5Z"/><path d="M9 9H6M15 9h3M9 15H6M15 15h3"/></symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M20 3c-7 0-14 2-14 9a6 6 0 0 0 6 6c7 0 8-8 8-15Z"/><path d="M3 21 15 9"/></symbol>
+    <symbol id="icon-traffic" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="18" rx="3"/><circle cx="12" cy="7" r="1.5"/><circle cx="12" cy="11" r="1.5"/><circle cx="12" cy="15" r="1.5"/><path d="M12 20v2"/></symbol>
+    <symbol id="icon-shirt" viewBox="0 0 24 24"><path d="m8 3-5 4 3 5 2-1v10h8V11l2 1 3-5-5-4a4 4 0 0 1-8 0Z"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5.5 3.4 9.4 8 11 4.6-1.6 8-5.5 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15ZM5 2l.8 2.2L8 5l-2.2.8L5 8l-.8-2.2L2 5l2.2-.8L5 2Z"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M14 3h7v7M10 14 21 3M21 14v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h6"/></symbol>
+    <symbol id="icon-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="m8.5 13-1.5 8 5-3 5 3-1.5-8"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 3h6a3 3 0 0 1 3 3v15a3 3 0 0 0-3-3H4V3ZM20 3h-4a3 3 0 0 0-3 3v15a3 3 0 0 1 3-3h4V3Z"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Back to home">
+        <span class="brand-mark">BP<span>.</span></span>
+        <span class="brand-text">Prasanna Kumari</span>
+      </a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's talk <svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation menu">
+        <svg class="icon menu-icon"><use href="#icon-menu"></use></svg>
+        <svg class="icon close-icon"><use href="#icon-close"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-aurora aurora-one" aria-hidden="true"></div>
+      <div class="hero-aurora aurora-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="availability hero-enter"><span class="status-dot"></span> Open to internships & entry-level opportunities</div>
+          <p class="hero-kicker hero-enter">Hi, I'm</p>
+          <h1 id="hero-title" class="hero-enter">Burri Eeswara<br><span class="gradient-text">Prasanna Kumari</span></h1>
+          <p class="hero-role hero-enter">Aspiring Software Developer <span>|</span> AI &amp; IoT Enthusiast</p>
+          <p class="hero-intro hero-enter">I’m a B.Tech student passionate about Python, Artificial Intelligence, Web Development and IoT. I enjoy building practical projects and exploring new technologies to solve real-world problems.</p>
+          <div class="hero-actions hero-enter">
+            <a class="btn btn-primary" href="#projects">View projects <svg class="icon"><use href="#icon-arrow-right"></use></svg></a>
+            <a class="btn btn-secondary" href="assets/Burri-Eeswara-Prasanna-Kumari-Resume.pdf" download>Download resume <svg class="icon"><use href="#icon-download"></use></svg></a>
+          </div>
+          <div class="hero-socials hero-enter" aria-label="Social links">
+            <a href="#" class="social-link" data-contact="github" aria-label="GitHub profile, link to be added"><svg class="icon"><use href="#icon-github"></use></svg><span>GitHub</span></a>
+            <a href="#" class="social-link" data-contact="linkedin" aria-label="LinkedIn profile, link to be added"><svg class="icon"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a>
+            <a href="#" class="social-link" data-contact="email" aria-label="Email address, to be added"><svg class="icon"><use href="#icon-mail"></use></svg><span>Email</span></a>
+          </div>
+          <div class="hero-meta hero-enter" aria-label="Portfolio highlights">
+            <div><strong>04</strong><span>Featured projects</span></div>
+            <div><strong>05</strong><span>Technology areas</span></div>
+            <div><strong>2027</strong><span>B.Tech expected</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-enter" data-tilt>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="portrait-card">
+            <div class="portrait-card-top"><span></span><span></span><span></span><small>profile.js</small></div>
+            <div class="portrait-placeholder">
+              <div class="portrait-halo" aria-hidden="true"></div>
+              <svg class="portrait-user"><use href="#icon-user"></use></svg>
+              <span class="portrait-initials">BP</span>
+              <span class="portrait-note">Your professional photo</span>
+            </div>
+            <div class="portrait-card-bottom">
+              <div><span class="status-dot"></span> Curious by default</div>
+              <span>Developer / Builder</span>
+            </div>
+          </div>
+          <div class="float-card float-ai"><svg class="icon"><use href="#icon-brain"></use></svg><div><strong>AI + Machine Learning</strong><span>Learning by building</span></div></div>
+          <div class="float-card float-iot"><svg class="icon"><use href="#icon-circuit"></use></svg><div><strong>IoT &amp; Embedded</strong><span>Real-world problem solving</span></div></div>
+          <div class="code-card" aria-hidden="true"><span class="code-purple">const</span> focus = [<br>&nbsp;&nbsp;<span class="code-cyan">"AI"</span>, <span class="code-cyan">"IoT"</span>, <span class="code-cyan">"Web"</span><br>];</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span>Scroll to explore</span><svg class="icon"><use href="#icon-chevron"></use></svg></a>
+    </section>
+
+    <div class="skill-marquee" aria-label="Core interests: Python, Artificial Intelligence, Web Development, IoT, Machine Learning, OpenCV">
+      <div class="marquee-track">
+        <div class="marquee-group"><span>Python</span><i></i><span>Artificial Intelligence</span><i></i><span>Web Development</span><i></i><span>IoT</span><i></i><span>Machine Learning</span><i></i><span>OpenCV</span><i></i></div>
+        <div class="marquee-group" aria-hidden="true"><span>Python</span><i></i><span>Artificial Intelligence</span><i></i><span>Web Development</span><i></i><span>IoT</span><i></i><span>Machine Learning</span><i></i><span>OpenCV</span><i></i></div>
+      </div>
+    </div>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span>01</span> About me</p><h2 id="about-title">Technology with a purpose.</h2></div>
+          <p>A curious developer who enjoys turning ideas into working systems and learning through every build.</p>
+        </div>
+        <div class="about-layout">
+          <div class="about-story reveal">
+            <p class="about-lead">I’m interested in the space where <span>software, intelligence and connected devices</span> meet.</p>
+            <p>My projects explore home security, personalized recommendations, traffic management and plant care. Each one reflects my interest in building useful solutions, understanding how systems work and continuously improving my technical foundation.</p>
+            <p>I’m currently looking for opportunities where I can contribute, learn from experienced developers and grow into a well-rounded software professional.</p>
+            <div class="about-signature"><span>Burri Eeswara</span><strong>Prasanna Kumari</strong></div>
+          </div>
+          <div class="about-cards">
+            <article class="info-card reveal" style="--delay: 0ms"><div class="info-icon"><svg class="icon"><use href="#icon-graduation"></use></svg></div><div><h3>Educational background</h3><p>B.Tech student, currently pursuing my degree from 2023 to 2027.</p></div></article>
+            <article class="info-card reveal" style="--delay: 80ms"><div class="info-icon"><svg class="icon"><use href="#icon-cpu"></use></svg></div><div><h3>Technology interests</h3><p>Artificial Intelligence, Machine Learning, Computer Vision, Web Development and IoT.</p></div></article>
+            <article class="info-card reveal" style="--delay: 160ms"><div class="info-icon"><svg class="icon"><use href="#icon-target"></use></svg></div><div><h3>Career goal</h3><p>Grow into a versatile software developer who builds reliable, human-centered solutions.</p></div></article>
+            <article class="info-card reveal" style="--delay: 240ms"><div class="info-icon"><svg class="icon"><use href="#icon-briefcase"></use></svg></div><div><h3>Opportunities I’m seeking</h3><p>Internships, entry-level roles and collaborative projects in software, AI, web or IoT.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span>02</span> Technical skills</p><h2 id="skills-title">My builder’s toolkit.</h2></div>
+          <p>A growing mix of programming, web, data, AI and hardware skills used to bring ideas to life.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal" style="--delay: 0ms"><div class="skill-card-head"><div class="skill-icon"><svg class="icon"><use href="#icon-code"></use></svg></div><span>01</span></div><h3>Programming languages</h3><p>Strong foundations in structured and object-oriented programming.</p><div class="tech-tags"><span>C</span><span>C++</span><span>Java</span><span>Python</span></div></article>
+          <article class="skill-card reveal" style="--delay: 70ms"><div class="skill-card-head"><div class="skill-icon"><svg class="icon"><use href="#icon-eye"></use></svg></div><span>02</span></div><h3>Web development</h3><p>Building responsive, interactive user experiences for the web.</p><div class="tech-tags"><span>HTML</span><span>CSS</span><span>React.js</span></div></article>
+          <article class="skill-card reveal" style="--delay: 140ms"><div class="skill-card-head"><div class="skill-icon"><svg class="icon"><use href="#icon-database"></use></svg></div><span>03</span></div><h3>Backend &amp; data</h3><p>Creating application logic and working with relational data.</p><div class="tech-tags"><span>Flask</span><span>SQL</span><span>MySQL</span></div></article>
+          <article class="skill-card reveal" style="--delay: 210ms"><div class="skill-card-head"><div class="skill-icon"><svg class="icon"><use href="#icon-circuit"></use></svg></div><span>04</span></div><h3>Hardware &amp; IoT</h3><p>Connecting sensors and microcontrollers to practical systems.</p><div class="tech-tags"><span>Arduino</span><span>ESP32</span><span>Sensors</span></div></article>
+          <article class="skill-card reveal skill-card-wide" style="--delay: 280ms"><div class="skill-card-head"><div class="skill-icon"><svg class="icon"><use href="#icon-brain"></use></svg></div><span>05</span></div><div><h3>AI &amp; computer vision</h3><p>Exploring intelligent systems, data-driven recommendations and visual understanding.</p></div><div class="tech-tags"><span>Artificial Intelligence</span><span>Machine Learning</span><span>OpenCV</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span>03</span> Selected work</p><h2 id="projects-title">Projects that solve problems.</h2></div>
+          <p>Four builds spanning security, AI, mobility and sustainability. Open each project to explore the idea and working process.</p>
+        </div>
+
+        <article class="project-card reveal" id="project-door">
+          <figure class="project-visual">
+            <div class="project-visual-top"><span>01 / SECURITY</span><span class="visual-status"><i></i> IoT system</span></div>
+            <img src="assets/project-door-security.svg" alt="Illustrative diagram of a door security system with a door sensor, microcontroller and buzzer" loading="lazy">
+            <figcaption>Illustrative system diagram</figcaption>
+          </figure>
+          <div class="project-content">
+            <p class="project-type">IoT · Embedded systems</p>
+            <h3>IoT Door Security System</h3>
+            <p class="project-summary">A sensor-driven intrusion alarm designed to detect unauthorized entry and trigger an immediate buzzer alert.</p>
+            <div class="project-block"><h4>Why I developed it</h4><p>To explore how accessible sensors and embedded systems can strengthen basic home security and provide timely alerts.</p></div>
+            <div class="project-block"><h4>How it works</h4><ol class="project-steps"><li><span>01</span>A door or window sensor detects a change when the protected entry point is opened.</li><li><span>02</span>A microcontroller reads the sensor signal and evaluates the security state.</li><li><span>03</span>The buzzer and indicators alert users when unauthorized access is detected.</li></ol></div>
+            <div class="tech-tags"><span>IoT</span><span>Sensors</span><span>Microcontrollers</span><span>Alerts</span></div>
+            <div class="project-actions"><button class="btn btn-primary btn-small" type="button" data-project-toggle="door-details" aria-expanded="false" aria-controls="door-details">View build details <svg class="icon"><use href="#icon-chevron"></use></svg></button><button class="btn btn-ghost btn-small" type="button" data-placeholder="Add the GitHub repository URL for the IoT Door Security System."><svg class="icon"><use href="#icon-github"></use></svg> GitHub <span class="link-soon">Link soon</span></button></div>
+            <div class="project-extra" id="door-details" hidden><div><h4>Core components</h4><p>Microcontroller, magnetic contact sensor, active buzzer, status LEDs, breadboard and power supply.</p></div><div class="media-note"><svg class="icon"><use href="#icon-sparkles"></use></svg><p><strong>Media to add</strong>Prototype photos and a working demonstration video.</p></div></div>
+          </div>
+        </article>
+
+        <article class="project-card reverse reveal" id="project-fashion">
+          <figure class="project-visual">
+            <div class="project-visual-top"><span>02 / AI + WEB</span><span class="visual-status"><i></i> Recommendation engine</span></div>
+            <img src="assets/project-fashion-stylist.svg" alt="Concept interface for an AI personal fashion stylist with style preferences and outfit recommendations" loading="lazy">
+            <figcaption>Concept interface illustration</figcaption>
+          </figure>
+          <div class="project-content">
+            <p class="project-type">AI · Web development</p>
+            <h3>AI Personal Fashion Stylist</h3>
+            <p class="project-summary">A personalized outfit discovery experience that considers appearance preferences, occasion and budget.</p>
+            <div class="project-block"><h4>Why I developed it</h4><p>To make fashion recommendations more personal and approachable by combining user preferences with intelligent suggestions.</p></div>
+            <div class="project-block"><h4>How it works</h4><ol class="project-steps"><li><span>01</span>Users enter skin tone, body shape, occasion and budget.</li><li><span>02</span>The recommendation logic considers color compatibility, fit, dress code and price.</li><li><span>03</span>The website presents outfit ideas, color suggestions and a clear recommendation result.</li></ol></div>
+            <div class="tech-tags"><span>AI</span><span>Python</span><span>Recommendation logic</span><span>Web interface</span></div>
+            <div class="project-actions"><button class="btn btn-primary btn-small" type="button" data-project-toggle="fashion-details" aria-expanded="false" aria-controls="fashion-details">View build details <svg class="icon"><use href="#icon-chevron"></use></svg></button><button class="btn btn-ghost btn-small" type="button" data-placeholder="Add the GitHub repository URL for the AI Personal Fashion Stylist."><svg class="icon"><use href="#icon-github"></use></svg> GitHub <span class="link-soon">Link soon</span></button><button class="btn btn-ghost btn-small" type="button" data-placeholder="Add the live website URL for the AI Personal Fashion Stylist."><svg class="icon"><use href="#icon-external"></use></svg> Live demo <span class="link-soon">Link soon</span></button></div>
+            <div class="project-extra" id="fashion-details" hidden><div><h4>User experience</h4><p>A guided preference form, personalized result cards and explanations that help users understand each recommendation.</p></div><div class="media-note"><svg class="icon"><use href="#icon-sparkles"></use></svg><p><strong>Media to add</strong>Replace the concept visual with real website screenshots and add a demo video.</p></div></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" id="project-traffic">
+          <figure class="project-visual">
+            <div class="project-visual-top"><span>03 / MOBILITY</span><span class="visual-status"><i></i> Adaptive control</span></div>
+            <img src="assets/project-traffic-signal.svg" alt="Illustrative traffic intersection showing IR sensors, vehicle density and adaptive traffic signals" loading="lazy">
+            <figcaption>Illustrative traffic-control diagram</figcaption>
+          </figure>
+          <div class="project-content">
+            <p class="project-type">IoT · Sensor systems</p>
+            <h3>IoT Smart Traffic Signal System</h3>
+            <p class="project-summary">An adaptive traffic concept that uses vehicle-density inputs to improve signal timing at an intersection.</p>
+            <div class="project-block"><h4>Why I developed it</h4><p>To explore a practical response to unequal traffic flow and unnecessary waiting at fixed-time signals.</p></div>
+            <div class="project-block"><h4>How it works</h4><ol class="project-steps"><li><span>01</span>IR sensors detect vehicle presence and estimate density across the lanes.</li><li><span>02</span>The controller compares the inputs and determines which direction needs priority.</li><li><span>03</span>Signals change according to traffic conditions, helping manage flow more efficiently.</li></ol></div>
+            <div class="tech-tags"><span>IR sensors</span><span>IoT</span><span>Traffic logic</span><span>Automation</span></div>
+            <div class="project-actions"><button class="btn btn-primary btn-small" type="button" data-project-toggle="traffic-details" aria-expanded="false" aria-controls="traffic-details">View build details <svg class="icon"><use href="#icon-chevron"></use></svg></button><button class="btn btn-ghost btn-small" type="button" data-placeholder="Add the GitHub repository URL for the IoT Smart Traffic Signal System."><svg class="icon"><use href="#icon-github"></use></svg> GitHub <span class="link-soon">Link soon</span></button></div>
+            <div class="project-extra" id="traffic-details" hidden><div><h4>Core components</h4><p>IR proximity sensors, microcontroller, red/amber/green LED modules, connecting wires and a power supply.</p></div><div class="media-note"><svg class="icon"><use href="#icon-sparkles"></use></svg><p><strong>Media to add</strong>Hardware setup photos, circuit diagram and a working demonstration.</p></div></div>
+          </div>
+        </article>
+
+        <article class="project-card reverse reveal" id="project-plant">
+          <figure class="project-visual">
+            <div class="project-visual-top"><span>04 / SUSTAINABILITY</span><span class="visual-status"><i></i> Plant care</span></div>
+            <img src="assets/project-plant-monitoring.svg" alt="Illustrative smart plant monitoring system with soil moisture sensing, environmental monitoring and watering alerts" loading="lazy">
+            <figcaption>Illustrative monitoring diagram</figcaption>
+          </figure>
+          <div class="project-content">
+            <p class="project-type">IoT · Environmental sensing</p>
+            <h3>IoT-Based Smart Plant Monitoring System</h3>
+            <p class="project-summary">A plant-care system that tracks soil and environmental conditions and alerts users when attention is needed.</p>
+            <div class="project-block"><h4>Why I developed it</h4><p>To make everyday plant care more informed by providing clear feedback about soil moisture and surrounding conditions.</p></div>
+            <div class="project-block"><h4>How it works</h4><ol class="project-steps"><li><span>01</span>A soil moisture sensor measures the water content around the plant roots.</li><li><span>02</span>Environmental sensors track surrounding conditions for additional context.</li><li><span>03</span>The system generates watering alerts when conditions indicate the plant needs care.</li></ol></div>
+            <div class="tech-tags"><span>Soil moisture</span><span>Environmental sensors</span><span>IoT</span><span>Alerts</span></div>
+            <div class="project-actions"><button class="btn btn-primary btn-small" type="button" data-project-toggle="plant-details" aria-expanded="false" aria-controls="plant-details">View build details <svg class="icon"><use href="#icon-chevron"></use></svg></button><button class="btn btn-ghost btn-small" type="button" data-placeholder="Add the GitHub repository URL for the Smart Plant Monitoring System."><svg class="icon"><use href="#icon-github"></use></svg> GitHub <span class="link-soon">Link soon</span></button></div>
+            <div class="project-extra" id="plant-details" hidden><div><h4>Core components</h4><p>Soil moisture sensor, environmental sensors, microcontroller, display or alert module and power supply.</p></div><div class="media-note"><svg class="icon"><use href="#icon-sparkles"></use></svg><p><strong>Media to add</strong>Project photos, sensor details and a working demonstration.</p></div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span>04</span> Education</p><h2 id="education-title">Learning, stage by stage.</h2></div>
+          <p>An ongoing academic journey supported by curiosity, consistency and hands-on exploration.</p>
+        </div>
+        <div class="education-timeline">
+          <article class="education-item reveal"><div class="education-year">2023 — 2027</div><div class="education-dot"></div><div class="education-card"><div class="education-icon"><svg class="icon"><use href="#icon-graduation"></use></svg></div><div><p class="education-label">Currently pursuing</p><h3>Bachelor of Technology</h3><p>B.Tech degree program</p></div><span class="education-tag">In progress</span></div></article>
+          <article class="education-item reveal" style="--delay: 90ms"><div class="education-year">2021 — 2023</div><div class="education-dot"></div><div class="education-card"><div class="education-icon"><svg class="icon"><use href="#icon-book"></use></svg></div><div><p class="education-label">Intermediate education</p><h3>Pragati Junior College</h3><p>Academic foundation for higher education</p></div></div></article>
+          <article class="education-item reveal" style="--delay: 180ms"><div class="education-year">2020 — 2021</div><div class="education-dot"></div><div class="education-card"><div class="education-icon"><svg class="icon"><use href="#icon-book"></use></svg></div><div><p class="education-label">School education</p><h3>Srividya High School</h3><p>Early academic foundation</p></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span>05</span> Certifications &amp; achievements</p><h2 id="achievements-title">Learning beyond the classroom.</h2></div>
+          <p>Certifications, recognition and activities that reflect a balanced commitment to technical and personal growth.</p>
+        </div>
+        <div class="achievements-layout">
+          <div class="certification-list">
+            <article class="certification-card reveal"><div class="certification-icon"><svg class="icon"><use href="#icon-award"></use></svg></div><div><p>Certification</p><h3>Python &amp; AI</h3><span>Hippo Cloud</span></div><svg class="icon cert-check"><use href="#icon-check"></use></svg></article>
+            <article class="certification-card reveal" style="--delay: 80ms"><div class="certification-icon"><svg class="icon"><use href="#icon-award"></use></svg></div><div><p>Certification</p><h3>AI Management</h3><span>NPTEL</span></div><svg class="icon cert-check"><use href="#icon-check"></use></svg></article>
+            <article class="certification-card reveal" style="--delay: 160ms"><div class="certification-icon"><svg class="icon"><use href="#icon-award"></use></svg></div><div><p>Certification</p><h3>Soft Skills</h3><span>Nandi Foundation</span></div><svg class="icon cert-check"><use href="#icon-check"></use></svg></article>
+          </div>
+          <div class="achievement-panel reveal" style="--delay: 120ms"><div class="achievement-panel-head"><svg class="icon"><use href="#icon-sparkles"></use></svg><div><p>Highlights</p><h3>Recognition &amp; teamwork</h3></div></div><ul><li><span>01</span><div><strong>Science Day prizes</strong><p>Recognition for participation and achievement.</p></div></li><li><span>02</span><div><strong>Kho-Kho wins</strong><p>Teamwork, discipline and competitive spirit.</p></div></li><li><span>03</span><div><strong>Throwball wins</strong><p>Collaboration and sportsmanship on and off the court.</p></div></li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-aurora" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-heading reveal"><p class="eyebrow"><span>06</span> Contact me</p><h2 id="contact-title">Let’s build something<br><span class="gradient-text">meaningful together.</span></h2><p>I’m open to internships, entry-level opportunities, collaborations and conversations about software, AI and IoT.</p></div>
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <a href="#" class="contact-card" data-contact="email"><div class="contact-icon"><svg class="icon"><use href="#icon-mail"></use></svg></div><div><span>Email</span><strong data-contact-value="email">Add your email address</strong></div><svg class="icon contact-arrow"><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="#" class="contact-card" data-contact="linkedin"><div class="contact-icon"><svg class="icon"><use href="#icon-linkedin"></use></svg></div><div><span>LinkedIn</span><strong data-contact-value="linkedin">Add your LinkedIn profile</strong></div><svg class="icon contact-arrow"><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="#" class="contact-card" data-contact="github"><div class="contact-icon"><svg class="icon"><use href="#icon-github"></use></svg></div><div><span>GitHub</span><strong data-contact-value="github">Add your GitHub profile</strong></div><svg class="icon contact-arrow"><use href="#icon-arrow-up-right"></use></svg></a>
+            <div class="contact-note"><svg class="icon"><use href="#icon-pin"></use></svg><p>Open to remote, hybrid or on-site opportunities.</p></div>
+          </div>
+          <form class="contact-form reveal" id="contactForm" style="--delay: 120ms">
+            <div class="form-row"><div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required></div><div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div></div>
+            <div class="form-field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What would you like to talk about?"></div>
+            <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me a little about the opportunity or idea..." required></textarea></div>
+            <button class="btn btn-primary form-submit" type="submit">Send message <svg class="icon"><use href="#icon-send"></use></svg></button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap"><a class="brand" href="#home"><span class="brand-mark">BP<span>.</span></span><span class="brand-text">Prasanna Kumari</span></a><p>© <span id="year"></span> Burri Eeswara Prasanna Kumari. Built with curiosity and care.</p><a class="back-to-top" href="#home">Back to top <svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><svg class="icon"><use href="#icon-sparkles"></use></svg><span id="toastMessage"></span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

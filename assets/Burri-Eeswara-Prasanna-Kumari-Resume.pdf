@@ -1,0 +1,124 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Info 7 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4018 >>
+stream
+0.080 0.090 0.150 rg
+BT /F2 21 Tf 1 0 0 1 44.00 800.00 Tm (Burri Eeswara Prasanna Kumari) Tj ET
+0.420 0.270 0.720 rg
+BT /F1 10.5 Tf 1 0 0 1 44.00 776.00 Tm (Aspiring Software Developer | AI & IoT Enthusiast) Tj ET
+0.550 0.450 0.800 rg
+0.6 w 44 758.00 m 551 758.00 l S
+0.250 0.280 0.350 rg
+BT /F1 9.2 Tf 1 0 0 1 44.00 738.00 Tm (B.Tech student interested in Python, Artificial Intelligence, Web Development and IoT. I enjoy building) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 44.00 725.60 Tm (practical projects and exploring new technologies to solve real-world problems.) Tj ET
+0.420 0.270 0.720 rg
+BT /F2 9.2 Tf 1 0 0 1 44.00 705.20 Tm (TECHNICAL SKILLS) Tj ET
+0.840 0.850 0.890 rg
+0.6 w 44 697.20 m 551 697.20 l S
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 682.20 Tm (Languages:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 94.12 682.20 Tm (C, C++, Java, Python) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 670.20 Tm (Web:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 66.04 670.20 Tm (HTML, CSS, React.js) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 658.20 Tm (Backend & Data:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 117.52 658.20 Tm (Flask, SQL, MySQL) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 646.20 Tm (Hardware & IoT:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 117.52 646.20 Tm (Arduino, ESP32, Sensors) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 634.20 Tm (AI & Vision:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 103.48 634.20 Tm (Artificial Intelligence, Machine Learning, OpenCV) Tj ET
+0.420 0.270 0.720 rg
+BT /F2 9.2 Tf 1 0 0 1 44.00 614.20 Tm (PROJECTS) Tj ET
+0.840 0.850 0.890 rg
+0.6 w 44 606.20 m 551 606.20 l S
+0.120 0.140 0.200 rg
+BT /F2 9.6 Tf 1 0 0 1 44.00 591.20 Tm (IoT Door Security System) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 8.8 Tf 1 0 0 1 44.00 579.20 Tm (Sensor-based intrusion detection with a buzzer alert for unauthorized entry.) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.6 Tf 1 0 0 1 44.00 564.80 Tm (AI Personal Fashion Stylist) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 8.8 Tf 1 0 0 1 44.00 552.80 Tm (Personalized outfit and color recommendations using preferences, occasion and budget.) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.6 Tf 1 0 0 1 44.00 538.40 Tm (IoT Smart Traffic Signal System) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 8.8 Tf 1 0 0 1 44.00 526.40 Tm (IR sensor-based vehicle density detection for adaptive traffic signal control.) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.6 Tf 1 0 0 1 44.00 512.00 Tm (IoT-Based Smart Plant Monitoring System) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 8.8 Tf 1 0 0 1 44.00 500.00 Tm (Soil moisture and environmental monitoring with watering alerts.) Tj ET
+0.420 0.270 0.720 rg
+BT /F2 9.2 Tf 1 0 0 1 44.00 477.60 Tm (EDUCATION) Tj ET
+0.840 0.850 0.890 rg
+0.6 w 44 469.60 m 551 469.60 l S
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 454.60 Tm (B.Tech:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 80.08 454.60 Tm (2023-2027) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 442.60 Tm (Pragati Junior College:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 154.96 442.60 Tm (2021-2023) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 9.0 Tf 1 0 0 1 44.00 430.60 Tm (Srividya High School:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 9.0 Tf 1 0 0 1 145.60 430.60 Tm (2020-2021) Tj ET
+0.420 0.270 0.720 rg
+BT /F2 9.2 Tf 1 0 0 1 44.00 410.60 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+0.840 0.850 0.890 rg
+0.6 w 44 402.60 m 551 402.60 l S
+0.120 0.140 0.200 rg
+BT /F2 8.8 Tf 1 0 0 1 44.00 387.60 Tm (Certifications:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 8.8 Tf 1 0 0 1 116.06 387.60 Tm (Python & AI - Hippo Cloud; AI Management - NPTEL; Soft Skills - Nandi Foundation) Tj ET
+0.120 0.140 0.200 rg
+BT /F2 8.8 Tf 1 0 0 1 44.00 375.60 Tm (Achievements:) Tj ET
+0.250 0.280 0.350 rg
+BT /F1 8.8 Tf 1 0 0 1 106.91 375.60 Tm (Science Day prizes; Kho-Kho wins; Throwball wins) Tj ET
+0.550 0.570 0.640 rg
+0.5 w 44 34 m 551 34 l S
+BT /F1 7.5 Tf 1 0 0 1 44 22 Tm (Portfolio resume - contact details and project links to be added) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Burri Eeswara Prasanna Kumari - Resume) /Author (Burri Eeswara Prasanna Kumari) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000076 00000 n 
+0000000133 00000 n 
+0000000269 00000 n 
+0000000339 00000 n 
+0000000414 00000 n 
+0000004483 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+4592
+%%EOF
