@@ -1,5 +1,5 @@
 const portfolioConfig = {
-  email: "",
+  email: "prasannaburri7@gmail.com",
   linkedin: "",
   github: "",
   formEndpoint: ""

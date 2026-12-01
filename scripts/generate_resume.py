@@ -60,7 +60,9 @@ def labeled(label: str, value: str, size: float = 9.0) -> None:
 text("Burri Eeswara Prasanna Kumari", LEFT, Y, size=21, bold=True, color=(0.08, 0.09, 0.15))
 Y -= 24
 text("Aspiring Software Developer | AI & IoT Enthusiast", LEFT, Y, size=10.5, color=(0.42, 0.27, 0.72))
-Y -= 18
+Y -= 15
+text("Email: prasannaburri7@gmail.com", LEFT, Y, size=9, color=(0.25, 0.28, 0.35))
+Y -= 14
 line(Y, color=(0.55, 0.45, 0.8))
 Y -= 20
 paragraph("B.Tech student interested in Python, Artificial Intelligence, Web Development and IoT. I enjoy building practical projects and exploring new technologies to solve real-world problems.", size=9.2, leading=12.4, width=108)
@@ -99,7 +101,7 @@ if Y < 42:
 
 set_color(0.55, 0.57, 0.64)
 commands.append(f"0.5 w {LEFT} 34 m {RIGHT} 34 l S")
-commands.append(f"BT /F1 7.5 Tf 1 0 0 1 {LEFT} 22 Tm (Portfolio resume - contact details and project links to be added) Tj ET")
+commands.append(f"BT /F1 7.5 Tf 1 0 0 1 {LEFT} 22 Tm (Portfolio resume - LinkedIn, GitHub and project links to be added) Tj ET")
 
 content = ("\n".join(commands) + "\n").encode("ascii")
 objects = [
