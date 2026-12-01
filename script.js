@@ -1,6 +1,5 @@
 const portfolioConfig = {
   email: "prasannaburri7@gmail.com",
-  linkedin: "",
   github: "",
   formEndpoint: ""
 };
@@ -166,13 +165,11 @@ document.querySelectorAll("[data-placeholder]").forEach((button) => {
 
 const contactPlaceholders = {
   email: "Add your email address",
-  linkedin: "Add your LinkedIn profile",
   github: "Add your GitHub profile"
 };
 
 const contactHrefs = {
   email: portfolioConfig.email ? `mailto:${portfolioConfig.email}` : "",
-  linkedin: portfolioConfig.linkedin,
   github: portfolioConfig.github
 };
 
