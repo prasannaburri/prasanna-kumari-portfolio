@@ -656,6 +656,18 @@ summary:focus-visible {
   font-size: 9px;
 }
 
+.portrait-frame {
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  background: #080a14;
+}
+
+.portfolio-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .portrait-placeholder {
   position: relative;
   display: grid;
